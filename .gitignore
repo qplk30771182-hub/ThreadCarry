@@ -1,0 +1,8 @@
+*.json
+*.zip
+!fixture.zip
+*.txt
+threads*.md
+thread.md
+.env*
+__pycache__/
