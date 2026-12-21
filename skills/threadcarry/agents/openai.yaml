@@ -1,0 +1,4 @@
+interface:
+  display_name: "ThreadCarry 对话存档"
+  short_description: "保存当前对话和工作进度，在新对话中恢复项目并接着完成任务"
+  default_prompt: "$threadcarry save 保存对话和工作进度，生成迁移包。"
